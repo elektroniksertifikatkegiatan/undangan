@@ -1,0 +1,102 @@
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "teks_intro" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 12
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "teks_kutipan" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 12
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "sumber_kutipan" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 12
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "nama_lengkap_pria" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 13
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "ortu_pria" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 13
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "alamat_pria" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 13
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "ig_pria" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 13
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "nama_lengkap_wanita" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 14
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "ortu_wanita" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 14
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "alamat_wanita" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 14
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "ig_wanita" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 14
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "judul_acara" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 15
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "waktu_acara" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 15
+[21-Feb-2026 14:33:11 UTC] PHP Warning:  Undefined array key "link_maps" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 15
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "video_gdrive" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 63
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_1" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_3" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_4" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_5" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_6" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_7" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_8" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_9" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_10" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_11" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_12" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_13" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_14" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:40:14 UTC] PHP Warning:  Undefined array key "galeri_15" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "video_gdrive" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 63
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_1" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_3" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_4" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_5" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_6" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_7" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_8" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_9" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_10" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 65
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_11" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_12" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_13" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_14" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 03:59:04 UTC] PHP Warning:  Undefined array key "galeri_15" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 66
+[22-Feb-2026 04:27:24 UTC] PHP Warning:  Undefined array key "galeri_16" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 64
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_cover" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 35
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_cover_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 35
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_hero" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 36
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_hero_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 36
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_pria" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 37
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_pria_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 37
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_wanita" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 38
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_wanita_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 38
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_countdown" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 39
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_countdown_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 39
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_acara" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 40
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_acara_2" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 40
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_penghubung" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 41
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_journey" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 41
+[22-Feb-2026 04:35:35 UTC] PHP Warning:  Undefined array key "foto_gift" in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 41
+[22-Feb-2026 06:05:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:05:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:06:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:06:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:07:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:07:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:10:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
+[22-Feb-2026 06:11:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'file_musik' in 'SET' in /home/aioaomjk/public_html/undangan/eci/admin/index.php:81
+Stack trace:
+#0 /home/aioaomjk/public_html/undangan/eci/admin/index.php(81): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/public_html/undangan/eci/admin/index.php on line 81
